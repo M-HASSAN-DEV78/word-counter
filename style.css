@@ -1,0 +1,28 @@
+  body {
+    /* background-color: rgb(21, 235, 142);
+    background-color: #3d1f1f; */
+    background-image:url("/wallpaper\ 3.png"  ) ;
+    
+
+  }
+
+  .red {
+    text-align: center;
+    background-color: red;
+    border: 2px solid rgb(102, 34, 158);
+
+  }
+
+  .blue {
+    text-align: center;
+    background-color: rgb(178, 187, 197);
+    border: 2px solid rgb(102, 34, 158);
+
+  }
+  #last {
+    text-align: center;
+    background-color: rgb(41, 8, 8);
+    border: 2px solid rgb(102, 34, 158);
+    color:whitesmoke;
+  }
+  
